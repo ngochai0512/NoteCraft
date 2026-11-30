@@ -187,7 +187,7 @@ keytool -genkeypair -v \
   -keyalg RSA -keysize 2048 -validity 10000
 ```
 
-Add these repository secrets:
+Add these as repository secrets, or as secrets in the `release` environment:
 
 - `ANDROID_KEYSTORE_BASE64` — Base64-encoded `notecraft-release.jks`
 - `ANDROID_KEYSTORE_PASSWORD`
